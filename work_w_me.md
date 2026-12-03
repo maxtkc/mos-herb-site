@@ -50,9 +50,9 @@ Our next five months together:
 - I send you new formulas and refills as needed.
 - On off weeks when we’re not meeting, I send you an accountability check-in form to fill out. This lets me know how things are going for you that week so that I can follow your progress and track changes to see what is helping and what isn’t.
 
-**Cost:** $180/month for six months. Payment plans available at no additional charge.
+**Cost:** $200/month for six months. Payment plans available at no additional charge.
 
-I take on a percentage of sliding scale clients at $100-$180/mo. These slots are intended for those who are represented by the low end of [this sliding scale self-placement tool](https://static1.squarespace.com/static/54a1bf90e4b07c077787ed68/t/55d650e6e4b0bb73fdc7b993/1440108774760/GreenBottleSlidingScale.png). Book a connection call to get on the waitlist for this!
+I take on a percentage of sliding scale clients at $100-$200/mo. These slots are intended for those who are represented by the low end of [this sliding scale self-placement tool](https://static1.squarespace.com/static/54a1bf90e4b07c077787ed68/t/55d650e6e4b0bb73fdc7b993/1440108774760/GreenBottleSlidingScale.png). Book a connection call to get on the waitlist for this!
 
 If you think we might be a good fit, the first step is to schedule a free call so we can chat about your concerns and see if herbs are a good way to address them.
 
@@ -65,10 +65,10 @@ If you think we might be a good fit, the first step is to schedule a free call s
 
 ![Picking Roses](/assets/images/resized_images/pickingroses_480x480.webp){: style="float: right; width: 50%"}
 
-These are for you if you are highly self-motivated and want to take a protocol and run with it with check-ins available as needed. We meet for 90 minutes and I give you a holistic protocol that addresses as many of your concerns as we’re able to get through in that time. We check in as needed -- usually six weeks after our initial appointment, and then every two months.
+These are for those who have completed my 6-month program, or for those who are highly self-motivated and want to take a protocol and run with it with check-ins available as needed. We meet for 90 minutes and I give you a holistic protocol that addresses as many of your concerns as we’re able to get through in that time. We check in as needed -- usually six weeks after our initial appointment, and then every two months.
 
-Initial (90 minutes) - $280\
-Follow-up (45 minutes) - $140
+Initial (90 minutes) - $340\
+Follow-up (45 minutes) - $150
 
 Not totally sure which option to choose, or even if we'd work well together? Feel free to schedule a call so we can talk it through together. There is no pressure to commit to working with me after booking a call!
 
