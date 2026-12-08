@@ -97,7 +97,7 @@ I am committed to offering a car-free accessible program. LexFarm is easily acce
     - April 18th 11am-5pm
     - May 16st 11am-5pm
     - October 10th 9am-3pm
-    - November 7th 9am-3pm
+    - November 14th 9am-3pm
 - Maine dates:
     - June 26th-27th
     - July 31st-August 1st
@@ -159,7 +159,7 @@ I am committed to offering a car-free accessible program. LexFarm is easily acce
     - May 23rd 11am-5pm
     - September 12th 11am-5pm
     - October 24th 11am-5pm
-    - November 14th 10am-4pm
+    - November 21st 10am-4pm
 - Maine dates:
     - July 17-18th
     - August 14-15th
