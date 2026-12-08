@@ -3,7 +3,7 @@ layout: page
 title: Bioregional Community Herbalist Training Program
 feature_image: "/assets/images/webp/vtharvest.webp"
 ---
-##### [Register here](https://www.hisawyer.com/lexington-community-farm/schedules/activity-set/2106092) for 2027!
+##### [Register here](https://www.hisawyer.com/lexington-community-farm/schedules/activity-set/2102916) for 2027!
 
 ![](/assets/images/heathertulsi.jpg){: style="float: left; width: 50%"}
 
